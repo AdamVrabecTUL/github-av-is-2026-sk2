@@ -50,7 +50,22 @@ namespace program000b_generator
                 // Deklarace pole a generátoru
                 int[] myArray = new int[n];
                 Random randomNumber = new Random();
-            }
+
+                // 1. Generování a výpis náhodných čísel
+                Console.WriteLine("\nNáhodná čísla:");
+                for (int i = 0; i < n; i++)
+                {
+                    // upperBound + 1 zajistí, že je horní mez v intervalu zahrnuta
+                    myArray[i] = randomNumber.Next(lowerBound, upperBound + 1);
+                    Console.Write($"{myArray[i]}; ");
+                }
+                Console.WriteLine("\n");
+
+                // 2. Hledání prvního maxima a minima
+                int max = myArray[0];
+                int maxIndex = 0;
+                int min = myArray[0];
+                int minIndex = 0;
         }
     }
 }
